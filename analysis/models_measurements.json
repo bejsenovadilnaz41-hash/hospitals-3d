@@ -1,0 +1,601 @@
+{
+  "_about": "Результаты анализа этапа 1. Источник: прямое чтение .skp (tools/skp_inspect.py). Единицы файла — дюймы (подтверждено высотой встроенной фигуры «Ty» = 75,3 ед.). Значения «если дюймы» — это модель как нарисована, без масштабирования.",
+  "_tz_dimensions": "Ориентировочные габариты из ТЗ (не архивные данные). Для №2446 в ТЗ «длина 20, ширина 30»; здесь длинной стороной принято 30 м.",
+  "models": {
+    "2445": {
+      "file": "госпиталь_2445.skp",
+      "bytes": 328771,
+      "sha256": "111ba2f960286e3cc87e945f0963cb369ebfbb6f73e88a31f8ffdad0d5ac8d05",
+      "skp_format": "27.0.0",
+      "display_units": "Inches",
+      "counts": {
+        "vertices": 333,
+        "edges": 531,
+        "faces": 198,
+        "faces_by_orientation": {
+          "horizontal": 50,
+          "vertical": 130,
+          "sloped": 18
+        },
+        "holes": 12,
+        "est_triangles": 945,
+        "loose_edges": 8,
+        "loose_edges_longest_m": [
+          29.37,
+          29.37,
+          7.96,
+          4.18
+        ]
+      },
+      "bbox_raw_inches": {
+        "min": [
+          380.336,
+          571.6,
+          0.0
+        ],
+        "max": [
+          3142.906,
+          1790.505,
+          1320.792
+        ],
+        "size": [
+          2762.57,
+          1218.905,
+          1320.792
+        ]
+      },
+      "size_m_if_inches": [
+        70.169,
+        30.96,
+        33.548
+      ],
+      "footprint_min_rect": {
+        "long_m": 70.17,
+        "short_m": 30.96,
+        "ratio": 2.27,
+        "angle_deg": 90.0
+      },
+      "height_m": 33.55,
+      "frequent_vertex_z_inches": {
+        "0.0": 110,
+        "208.9": 19,
+        "506.3": 19,
+        "533.4": 4,
+        "702.5": 9,
+        "718.5": 5,
+        "729.3": 4,
+        "1000.0": 9,
+        "1016.0": 5,
+        "1026.7": 4,
+        "1156.2": 133,
+        "1312.4": 1
+      },
+      "tags": [
+        "Layer0"
+      ],
+      "leftover_definitions": [
+        "Ty"
+      ],
+      "leftover_definition_bytes": 269938,
+      "model_dat_bytes": 372793,
+      "definition_instances_in_model": 0,
+      "textures": [
+        {
+          "file": "materials/[Brick Antique 01]/Brick_Antique.jpg",
+          "bytes": 14904
+        },
+        {
+          "file": "materials/[Roofing Scalloped]/Roofing Scalloped.jpg",
+          "bytes": 9778
+        }
+      ],
+      "tz_target_m": {
+        "length": 60,
+        "width": 10,
+        "ratio": 6.0
+      },
+      "scale_options": {
+        "as_drawn_k1": {
+          "k": 1.0,
+          "length_m": 70.2,
+          "width_m": 31.0,
+          "height_total_m": 33.5,
+          "height_to_eave_or_floor_m": 29.4,
+          "length_dev_pct": 17,
+          "width_dev_pct": 210
+        },
+        "match_length": {
+          "k": 0.855,
+          "length_m": 60.0,
+          "width_m": 26.5,
+          "height_total_m": 28.7,
+          "height_to_eave_or_floor_m": 25.1,
+          "length_dev_pct": 0,
+          "width_dev_pct": 165
+        },
+        "match_width": {
+          "k": 0.323,
+          "length_m": 22.7,
+          "width_m": 10.0,
+          "height_total_m": 10.8,
+          "height_to_eave_or_floor_m": 9.5,
+          "length_dev_pct": -62,
+          "width_dev_pct": 0
+        }
+      },
+      "single_uniform_scale_fits_tz": false,
+      "notes_ru": [
+        "Двухэтажный корпус с боковыми ризалитами и вальмовой крышей; на плане по ширине фасада — центральная часть и крылья.",
+        "Внутри есть перегородки: на уровне z=100 и z=620 дюймов план одинаковый (междуэтажного перекрытия в модели нет).",
+        "Над карнизом видны плоские участки на уровне z=1156 — возможно, не закрыты скаты крыши; проверить в SketchUp.",
+        "Лишние объекты: 8 одиночных рёбер (два вертикальных по 29,4 м), неиспользуемое определение «Ty»; экземпляра «Ty» в модели нет."
+      ],
+      "scale_decision": {
+        "policy_ru": "Только равномерный масштаб, пропорции модели сохраняются (решение заказчика 2026-12-17). Ориентиры ТЗ приблизительные и относятся к внешнему контуру всего здания с пристройками.",
+        "method_ru": "k = корень из (площадь ориентира / площадь охватывающего прямоугольника модели): отклонения по длине и ширине компенсируют друг друга.",
+        "provisional_k": 0.526,
+        "result_m": {
+          "length": 36.9,
+          "width": 16.3,
+          "height_total": 17.6,
+          "height_to_eave_or_floor": 15.5
+        },
+        "deviation_vs_tz_pct": {
+          "length": -39,
+          "width": 63
+        },
+        "height_check_ru": "Проверить по фото этажность и высоты этажей: при таком k карниз или этаж ≈ 15.5 м.",
+        "status_ru": "Предварительно. Уточнить по контуру здания в OpenStreetMap и фотографиям (этап 3); высоту отдельно от k не менять."
+      }
+    },
+    "2446": {
+      "file": "госпиталь_2446_1.skp",
+      "bytes": 419023,
+      "sha256": "fe925a34f967caf0980c0bbe7cd2ae95acac26a2d843c366300f3390db7a2588",
+      "skp_format": "27.0.0",
+      "display_units": "Inches",
+      "counts": {
+        "vertices": 498,
+        "edges": 800,
+        "faces": 302,
+        "faces_by_orientation": {
+          "horizontal": 74,
+          "vertical": 192,
+          "sloped": 36
+        },
+        "holes": 11,
+        "est_triangles": 1201,
+        "loose_edges": 29,
+        "loose_edges_longest_m": [
+          10.43,
+          10.15,
+          9.58,
+          4.13
+        ]
+      },
+      "bbox_raw_inches": {
+        "min": [
+          227.853,
+          61.696,
+          -0.0
+        ],
+        "max": [
+          1624.539,
+          1377.732,
+          743.308
+        ],
+        "size": [
+          1396.687,
+          1316.035,
+          743.308
+        ]
+      },
+      "size_m_if_inches": [
+        35.476,
+        33.427,
+        18.88
+      ],
+      "footprint_min_rect": {
+        "long_m": 35.48,
+        "short_m": 33.43,
+        "ratio": 1.06,
+        "angle_deg": 90.0
+      },
+      "height_m": 18.88,
+      "frequent_vertex_z_inches": {
+        "0.0": 150,
+        "51.8": 10,
+        "110.9": 23,
+        "228.9": 4,
+        "281.9": 23,
+        "356.4": 14,
+        "375.4": 39,
+        "377.3": 175,
+        "381.5": 2,
+        "425.6": 2,
+        "454.1": 2,
+        "653.7": 44
+      },
+      "tags": [
+        "Layer0"
+      ],
+      "leftover_definitions": [
+        "Ty"
+      ],
+      "leftover_definition_bytes": 269938,
+      "model_dat_bytes": 418563,
+      "definition_instances_in_model": 1,
+      "textures": [
+        {
+          "file": "materials/[Brick Antique 01]/Brick_Antique.jpg",
+          "bytes": 14904
+        },
+        {
+          "file": "materials/[Roofing Scalloped]/Roofing Scalloped.jpg",
+          "bytes": 9778
+        }
+      ],
+      "tz_target_m": {
+        "length": 30,
+        "width": 20,
+        "ratio": 1.5
+      },
+      "scale_options": {
+        "as_drawn_k1": {
+          "k": 1.0,
+          "length_m": 35.5,
+          "width_m": 33.4,
+          "height_total_m": 18.9,
+          "height_to_eave_or_floor_m": 16.6,
+          "length_dev_pct": 18,
+          "width_dev_pct": 67
+        },
+        "match_length": {
+          "k": 0.846,
+          "length_m": 30.0,
+          "width_m": 28.3,
+          "height_total_m": 16.0,
+          "height_to_eave_or_floor_m": 14.0,
+          "length_dev_pct": 0,
+          "width_dev_pct": 41
+        },
+        "match_width": {
+          "k": 0.598,
+          "length_m": 21.2,
+          "width_m": 20.0,
+          "height_total_m": 11.3,
+          "height_to_eave_or_floor_m": 9.9,
+          "length_dev_pct": -29,
+          "width_dev_pct": 0
+        }
+      },
+      "single_uniform_scale_fits_tz": false,
+      "notes_ru": [
+        "Версия госпиталь_2446_1.skp заменила прежнюю (она сохранена в source/superseded/).",
+        "Многообъёмное здание: портик со ступенями и фронтоном, несколько вальмовых крыш; окна почти только на лицевом фасаде, у верхнего объёма стены глухие.",
+        "Междуэтажное перекрытие есть: на уровне z≈377 дюймов (≈9,6 м как нарисовано) горизонтальные грани общей площадью ≈895 м², этажи можно разделять по высоте. На первом этаже подробные перегородки, на верхнем уровне (z≈500) контур и несколько стен.",
+        "Между объёмами видны открытые плоские участки на уровне перекрытия: двор или световой колодец либо не закрытые скаты — уточнить.",
+        "Лишние объекты: 29 одиночных рёбер без граней, из них три вертикальных по ≈10 м (на всю высоту первого этажа); фигура «Ty» в начале координат и её неиспользуемое определение (≈64 % данных модели).",
+        "Пропорции ближе к ориентиру, чем у прежней версии (отношение сторон 1,06 против 1,5): масштаб ×0,60 даёт длину 21,2 м (−29 %), ×0,85 даёт ширину 28,3 м (+41 %)."
+      ],
+      "superseded_versions": [
+        {
+          "file": "госпиталь_2446.skp",
+          "bytes": 334864,
+          "sha256": "c0eb2b96c8717451e2942b76093982847243fc3cc903fa7bb179bc2c81c21065",
+          "counts": {
+            "vertices": 724,
+            "edges": 1186,
+            "faces": 433,
+            "faces_by_orientation": {
+              "horizontal": 103,
+              "vertical": 313,
+              "sloped": 17
+            },
+            "holes": 16,
+            "est_triangles": 1617,
+            "loose_edges": 22,
+            "loose_edges_longest_m": [
+              1.27,
+              0.82,
+              0.71,
+              0.67
+            ]
+          },
+          "size_m_if_inches": [
+            8.515,
+            6.215,
+            7.134
+          ],
+          "footprint_min_rect": {
+            "long_m": 8.51,
+            "short_m": 6.21,
+            "ratio": 1.37,
+            "angle_deg": 0.0
+          },
+          "height_m": 7.13,
+          "textures": [
+            {
+              "file": "materials/[Brick Antique 01]/Brick_Antique.jpg",
+              "bytes": 14904
+            },
+            {
+              "file": "materials/[Roofing Tile Spanish]/Roofing_Tile_Spanish.jpg",
+              "bytes": 34207
+            }
+          ],
+          "replaced_on": "2026-12-17",
+          "note_ru": "Прежняя версия: основание в 3,2–3,5 раза меньше ориентира при нормальной высоте."
+        }
+      ],
+      "scale_decision": {
+        "policy_ru": "Только равномерный масштаб, пропорции модели сохраняются (решение заказчика 2026-12-17). Ориентиры ТЗ приблизительные и относятся к внешнему контуру всего здания с пристройками.",
+        "method_ru": "k = корень из (площадь ориентира / площадь охватывающего прямоугольника модели): отклонения по длине и ширине компенсируют друг друга.",
+        "provisional_k": 0.711,
+        "result_m": {
+          "length": 25.2,
+          "width": 23.8,
+          "height_total": 13.4,
+          "height_to_eave_or_floor": 11.8
+        },
+        "deviation_vs_tz_pct": {
+          "length": -16,
+          "width": 19
+        },
+        "height_check_ru": "Проверить по фото этажность и высоты этажей: при таком k карниз или этаж ≈ 11.8 м.",
+        "status_ru": "Предварительно. Уточнить по контуру здания в OpenStreetMap и фотографиям (этап 3); высоту отдельно от k не менять."
+      }
+    },
+    "3597": {
+      "file": "госпиталь_3597_2.skp",
+      "bytes": 552572,
+      "sha256": "b3c504771403f2fbdfd275c8f830d33540845f66394d3be6f46b16f6c6a6ac14",
+      "skp_format": "27.0.0",
+      "display_units": "Inches",
+      "counts": {
+        "vertices": 1807,
+        "edges": 2895,
+        "faces": 1055,
+        "faces_by_orientation": {
+          "horizontal": 359,
+          "vertical": 667,
+          "sloped": 29
+        },
+        "holes": 49,
+        "loose_edges": 49
+      },
+      "bbox_faces_inches": {
+        "min": [
+          136.621,
+          169.324,
+          0.0
+        ],
+        "max": [
+          871.525,
+          890.447,
+          650.313
+        ],
+        "size": [
+          734.904,
+          721.123,
+          650.313
+        ]
+      },
+      "size_m_if_inches": [
+        18.667,
+        18.317,
+        16.518
+      ],
+      "height_m": 16.52,
+      "tags": [
+        "Layer0",
+        "2.2."
+      ],
+      "leftover_definitions": [
+        "Ty"
+      ],
+      "leftover_definition_bytes": 269938,
+      "model_dat_bytes": 762269,
+      "definition_instances_in_model": 0,
+      "textures": [
+        {
+          "file": "materials/[Brick Antique 01]/Brick_Antique.jpg",
+          "bytes": 14904
+        },
+        {
+          "file": "materials/[Polished Concrete New]/Polished Concrete New.jpg",
+          "bytes": 11393
+        },
+        {
+          "file": "materials/[Roofing Shingles Wood]/Roofing_Shingles_Wood.jpg",
+          "bytes": 12305
+        }
+      ],
+      "tz_target_m": {
+        "length": 20,
+        "width": 10,
+        "ratio": 2.0
+      },
+      "single_uniform_scale_fits_tz": false,
+      "notes_ru": [
+        "Полная версия госпиталь_3597_2.skp заменила прежнюю модель-планировку (та сохранена в source/superseded/госпиталь_3597.skp).",
+        "Двухэтажное кирпичное здание с парадным фасадом, фигурным аттиком, пилястрами, карнизами, окнами, крышей и внутренней планировкой (включая лестницу и перегородки)."
+      ],
+      "superseded_versions": [
+        {
+          "file": "госпиталь_3597.skp",
+          "bytes": 253696,
+          "sha256": "ea8a3f44d71970ada747b1a5d79022d990525ea5b37da055d59dbefbb21cf316",
+          "size_m_if_inches": [
+            18.667,
+            16.849,
+            14.009
+          ],
+          "replaced_on": "2026-12-26",
+          "note_ru": "Прежняя версия: содержала только внутренние перегородки и лестницу без наружных фасадов и крыши."
+        }
+      ],
+      "scale_decision": {
+        "policy_ru": "Только равномерный масштаб, пропорции модели сохраняются (решение заказчика 2026-12-17).",
+        "method_ru": "k = корень из (площадь ориентира / площадь основания полной модели).",
+        "provisional_k": 0.765,
+        "result_m": {
+          "length": 14.28,
+          "width": 14.01,
+          "height_total": 12.64
+        },
+        "status_ru": "Уточнить по фотографиям фасадов на этапе 4."
+      }
+    },
+    "3598": {
+      "file": "госпиталь_3598.skp",
+      "bytes": 355243,
+      "sha256": "eea16e3c6f9931f0b71bf779d34266e8fcb64af10c8f137c8af99ed795f9f2e9",
+      "skp_format": "27.0.0",
+      "display_units": "Inches",
+      "counts": {
+        "vertices": 1229,
+        "edges": 1896,
+        "faces": 678,
+        "faces_by_orientation": {
+          "horizontal": 269,
+          "vertical": 311,
+          "sloped": 98
+        },
+        "holes": 132,
+        "est_triangles": 2712,
+        "loose_edges": 5,
+        "loose_edges_longest_m": [
+          13.01,
+          2.04,
+          2.04,
+          2.04
+        ]
+      },
+      "bbox_raw_inches": {
+        "min": [
+          1631.669,
+          2010.362,
+          0.0
+        ],
+        "max": [
+          4390.535,
+          5832.329,
+          1104.23
+        ],
+        "size": [
+          2758.866,
+          3821.967,
+          1104.23
+        ]
+      },
+      "size_m_if_inches": [
+        70.075,
+        97.078,
+        28.047
+      ],
+      "footprint_min_rect": {
+        "long_m": 97.08,
+        "short_m": 70.08,
+        "ratio": 1.39,
+        "angle_deg": 90.0
+      },
+      "height_m": 28.05,
+      "frequent_vertex_z_inches": {
+        "0.0": 25,
+        "145.5": 47,
+        "419.6": 47,
+        "420.1": 31,
+        "426.6": 24,
+        "432.5": 24,
+        "443.2": 32,
+        "484.4": 26,
+        "512.0": 39,
+        "603.1": 24,
+        "904.4": 24,
+        "1024.0": 34
+      },
+      "tags": [
+        "Layer0"
+      ],
+      "leftover_definitions": [
+        "Ty"
+      ],
+      "leftover_definition_bytes": 269938,
+      "model_dat_bytes": 619299,
+      "definition_instances_in_model": 1,
+      "textures": [
+        {
+          "file": "materials/[Cinder Block]/Cinder Block.jpg",
+          "bytes": 24878
+        },
+        {
+          "file": "materials/[Roofing Scalloped]/Roofing Scalloped.jpg",
+          "bytes": 9778
+        }
+      ],
+      "tz_target_m": {
+        "length": 40,
+        "width": 30,
+        "ratio": 1.33
+      },
+      "scale_options": {
+        "as_drawn_k1": {
+          "k": 1.0,
+          "length_m": 97.1,
+          "width_m": 70.1,
+          "height_total_m": 28.1,
+          "height_to_eave_or_floor_m": 26.0,
+          "length_dev_pct": 143,
+          "width_dev_pct": 134
+        },
+        "match_length": {
+          "k": 0.412,
+          "length_m": 40.0,
+          "width_m": 28.9,
+          "height_total_m": 11.6,
+          "height_to_eave_or_floor_m": 10.7,
+          "length_dev_pct": 0,
+          "width_dev_pct": -4
+        },
+        "match_width": {
+          "k": 0.428,
+          "length_m": 41.6,
+          "width_m": 30.0,
+          "height_total_m": 12.0,
+          "height_to_eave_or_floor_m": 11.1,
+          "length_dev_pct": 4,
+          "width_dev_pct": 0
+        }
+      },
+      "single_uniform_scale_fits_tz": true,
+      "notes_ru": [
+        "Самая детальная модель: двухэтажный фасад с арочными окнами 1-го этажа, поясом, крыльцом; план ступенчатый; внутри только оболочка (перегородок нет).",
+        "Один равномерный масштаб ≈0,41–0,43 совпадает с ориентиром 40×30 м в пределах ±4 % и даёт правдоподобную высоту (≈11–12 м).",
+        "Лишние объекты: фигура «Ty» у юго-западного угла, 5 одиночных рёбер (одно длиной 13 м)."
+      ],
+      "scale_decision": {
+        "policy_ru": "Только равномерный масштаб, пропорции модели сохраняются (решение заказчика 2026-12-17). Ориентиры ТЗ приблизительные и относятся к внешнему контуру всего здания с пристройками.",
+        "method_ru": "k = корень из (площадь ориентира / площадь охватывающего прямоугольника модели): отклонения по длине и ширине компенсируют друг друга.",
+        "provisional_k": 0.42,
+        "result_m": {
+          "length": 40.8,
+          "width": 29.4,
+          "height_total": 11.8,
+          "height_to_eave_or_floor": 10.9
+        },
+        "deviation_vs_tz_pct": {
+          "length": 2,
+          "width": -2
+        },
+        "height_check_ru": "Проверить по фото этажность и высоты этажей: при таком k карниз или этаж ≈ 10.9 м.",
+        "status_ru": "Предварительно. Уточнить по контуру здания в OpenStreetMap и фотографиям (этап 3); высоту отдельно от k не менять."
+      }
+    }
+  },
+  "_changes": [
+    "2026-12-17: №2446 заменён версией госпиталь_2446_1.skp; прежний файл в source/superseded/, прежний вид в analysis/renders/superseded/.",
+    "2026-12-17: добавлено scale_decision (предварительные равномерные k по решению заказчика); добавлены docs/ и CLAUDE.md для продолжения в Claude Code.",
+    "2026-12-26: №3597 заменён полной версией госпиталь_3597_2.skp (с наружными кирпичными фасадами, окнами, аттиком и крышей); прежняя модель-планировка сохранена в source/superseded/госпиталь_3597.skp."
+  ]
+}

@@ -1,0 +1,307 @@
+.map-canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.map-error-fallback {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+  color: var(--text-primary);
+}
+
+.map-top-left-stack {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  max-width: calc(100% - 28px);
+}
+
+.map-restore-panel-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--accent-brown);
+  background: var(--bg-map-overlay);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(4px);
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.map-restore-panel-btn:hover {
+  background: var(--accent-brown-soft);
+  transform: translateY(-1px);
+}
+
+.map-restore-panel-btn__badge {
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--accent-brown);
+  color: #fffdf9;
+  font-size: 11.5px;
+}
+
+.map-tile-warning {
+  max-width: 360px;
+  background: var(--accent-amber-soft);
+  border: 1px solid var(--accent-amber);
+  color: var(--text-primary);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  box-shadow: var(--shadow-sm);
+}
+
+.map-toolbar {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg-map-overlay);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 6px;
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(4px);
+}
+
+.map-toolbar__btn {
+  min-width: 32px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 15px;
+  font-weight: 600;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.map-toolbar__btn:hover {
+  background: var(--bg-surface-alt);
+  border-color: var(--border-strong);
+}
+
+.map-toolbar__btn--reset {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-green);
+}
+
+.map-toolbar__zoom {
+  font-size: 12px;
+  color: var(--text-secondary);
+  padding: 0 6px;
+  white-space: nowrap;
+}
+
+/* Пользовательские маркеры госпиталей */
+.hospital-marker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px 5px 8px;
+  border-radius: 999px;
+  border: 2px solid var(--accent-green);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  box-shadow: 0 4px 12px rgba(38, 77, 59, 0.28);
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  transform: translateY(-4px);
+  transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.hospital-marker::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -7px;
+  transform: translateX(-50%);
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 7px solid var(--accent-green);
+}
+
+.hospital-marker:hover {
+  transform: translateY(-7px) scale(1.03);
+  background: var(--accent-green-soft);
+}
+
+.hospital-marker--multi {
+  border-color: var(--accent-amber);
+}
+
+.hospital-marker--multi::after {
+  border-top-color: var(--accent-amber);
+}
+
+.hospital-marker--active {
+  background: var(--accent-brown);
+  border-color: #4d2a16;
+  color: #fffdf9;
+  transform: translateY(-7px) scale(1.07);
+  box-shadow: 0 6px 18px rgba(124, 74, 45, 0.42);
+}
+
+.hospital-marker--active::after {
+  border-top-color: #4d2a16;
+}
+
+.hospital-marker__dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent-green);
+  flex-shrink: 0;
+}
+
+.hospital-marker--multi .hospital-marker__dot {
+  background: var(--accent-amber);
+}
+
+.hospital-marker--active .hospital-marker__dot {
+  background: #f7ecd9;
+}
+
+.hospital-marker__badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--accent-amber-soft);
+  color: #6b4110;
+}
+
+.hospital-marker--active .hospital-marker__badge {
+  background: rgba(255, 255, 255, 0.22);
+  color: #fffdf9;
+}
+
+/* Легенда */
+.map-legend {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  z-index: 5;
+  max-width: 310px;
+  background: var(--bg-map-overlay);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(4px);
+}
+
+.map-legend--collapsed {
+  padding: 7px 10px;
+}
+
+.map-legend__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.map-legend__title {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+}
+
+.map-legend__toggle {
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  border-radius: var(--radius-sm);
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.map-legend__toggle:hover {
+  background: var(--bg-surface-alt);
+  color: var(--text-primary);
+}
+
+.map-legend__list {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.map-legend__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-primary);
+}
+
+.map-legend__swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  flex-shrink: 0;
+  border: 2px solid transparent;
+}
+
+.map-legend__swatch--single {
+  background: var(--bg-surface);
+  border-color: var(--accent-green);
+}
+
+.map-legend__swatch--multi {
+  background: var(--accent-amber-soft);
+  border-color: var(--accent-amber);
+}
+
+.map-legend__swatch--active {
+  background: var(--accent-brown);
+  border-color: #4d2a16;
+}
+
+.map-legend__footnote {
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 11.5px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 820px) {
+  .map-legend {
+    max-width: 240px;
+    bottom: 36px;
+  }
+
+  .map-toolbar__zoom {
+    display: none;
+  }
+}

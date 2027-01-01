@@ -1,0 +1,426 @@
+{
+  "projectTitle": "Эвакуационные госпитали Костанайской области в годы Второй мировой войны",
+  "sourceVerification": {
+    "kmlFilesConsistent": true,
+    "mappedHospitalsCount": 4,
+    "totalHospitalsCount": 5,
+    "coordinateOrder": "lng_lat"
+  },
+  "hospitals": [
+    {
+      "id": "2445",
+      "number": "2445",
+      "name": "Эвакогоспиталь № 2445",
+      "coordinates": [
+        63.6291783,
+        53.2187562
+      ],
+      "mapMarker": true,
+      "locationScope": "kostanay",
+      "multiBuildingCount": 1,
+      "multiBuildingConfirmed": true,
+      "multiBuildingNote": null,
+      "addresses": [
+        {
+          "id": "2445-tauelsizdik-114",
+          "buildingName": "Бывшая вечерняя школа №1 (ныне центр обслуживания населения)",
+          "address": "ул. Тауелсиздик, 114",
+          "oldAddress": null,
+          "modernAddress": null,
+          "note": null
+        }
+      ],
+      "historical": {
+        "title": "Эвакуационный госпиталь № 2445",
+        "beds": "300–360",
+        "dislocation": "Бывшая вечерняя школа №1. Ныне центр обслуживания населения. Тауелсиздик 114.",
+        "kmlDescription": "Ранее: Вечерняя школа №1. Ныне центр обслуживания населения. Тауелсиздик 114.",
+        "operationPeriod": "15.07.1941–31.12.1942.",
+        "staff": "Начальник – М.П.Воробьев, с 1941 г. – Д.С.Кожекин. Врачи Е. Карпова, С. И. Михелева. Старшие медсестры: Гугина Л. Е., Перекальская М. А. Медсестры: Грачева М. С., Романова Е. И., Чернецова А. Н.",
+        "staffNote": "По уточнению заказчика (17.12.2026): оба названы начальниками эвакогоспиталя, с 1941 года указан Д. С. Кожекин; точная дата смены руководства в источнике не приведена.",
+        "buildingHistory": "",
+        "patientCount": "",
+        "activityFeatures": ""
+      },
+      "dimensions": {
+        "lengthM": 36.91,
+        "widthM": 16.29,
+        "heightM": 17.65,
+        "originalAsDrawnM": {
+          "length": 70.17,
+          "width": 30.96,
+          "height": 33.55
+        },
+        "tzReferenceM": {
+          "length": 60,
+          "width": 10
+        },
+        "provisionalScaleK": 0.526,
+        "isProvisional": true,
+        "note": "Предварительный равномерный коэффициент этапа 1 (k = 0,526); на этапе 4 проверить высоту по фотографиям (контур в OSM: 62,6 × 21,1 м, 2 этажа)."
+      },
+      "model": {
+        "path": "models/hospital-2445.glb",
+        "status": "ready",
+        "orientationStatus": "osm_preliminary",
+        "azimuthDeg": 221,
+        "azimuthSource": "По оси ул. Тауелсиздик в OpenStreetMap (лицевой фасад к улице, ~221° ЮЗ); фото фасада ожидаются.",
+        "orientationConfirmedByPhoto": false,
+        "modelBuildingAddress": null,
+        "bytes": 140480,
+        "triangles": 1754,
+        "parts": [
+          "крыша",
+          "этаж_1",
+          "этаж_2"
+        ],
+        "note": "3D-модель подключена в формате GLB; ориентация предварительно согласована с осью улицы в OpenStreetMap и подлежит проверке по фотографиям фасадов."
+      },
+      "availableFloors": [],
+      "interior": {
+        "status": "hypothetical_in_model",
+        "isHypothetical": true,
+        "note": "Планы этажей и фото интерьеров пока не добавлены; имеющиеся в 3D-модели перегородки носят предварительный характер (предположительно)."
+      },
+      "photos": [],
+      "documents": [],
+      "sources": [
+        "Государственный архив Костанайской области"
+      ]
+    },
+    {
+      "id": "2446",
+      "number": "2446",
+      "name": "Эвакогоспиталь № 2446",
+      "coordinates": [
+        63.6438557,
+        53.2126174
+      ],
+      "mapMarker": true,
+      "locationScope": "kostanay",
+      "multiBuildingCount": 1,
+      "multiBuildingConfirmed": true,
+      "multiBuildingNote": null,
+      "addresses": [
+        {
+          "id": "2446-pushkina-33",
+          "buildingName": "Здание учительского института",
+          "address": "ул. Пушкина, 33",
+          "oldAddress": null,
+          "modernAddress": null,
+          "note": null
+        }
+      ],
+      "historical": {
+        "title": "Эвакуационный госпиталь № 2446",
+        "beds": "200",
+        "dislocation": "Здание учительского института. Пушкина 33.",
+        "kmlDescription": "Здание учительского института. Пушкина 33.",
+        "operationPeriod": "",
+        "staff": "",
+        "staffNote": null,
+        "buildingHistory": "",
+        "patientCount": "",
+        "activityFeatures": ""
+      },
+      "dimensions": {
+        "lengthM": 29.98,
+        "widthM": 28.25,
+        "heightM": 15.95,
+        "originalAsDrawnM": {
+          "length": 35.48,
+          "width": 33.43,
+          "height": 18.88
+        },
+        "tzReferenceM": {
+          "length": 30,
+          "width": 20
+        },
+        "provisionalScaleK": 0.845,
+        "isProvisional": true,
+        "note": "Равномерный масштаб по контуру здания в OpenStreetMap (ул. Пушкина, 33: 29,6 × 28,6 м; k ≈ 0,845). Высоту уточнить по фотографиям на этапе 4."
+      },
+      "model": {
+        "path": "models/hospital-2446.glb",
+        "status": "ready",
+        "orientationStatus": "osm_preliminary",
+        "azimuthDeg": 42,
+        "azimuthSource": "По оси ул. Пушкина в OpenStreetMap (~42° СВ); расположение портика уточнить по фотографиям.",
+        "orientationConfirmedByPhoto": false,
+        "modelBuildingAddress": null,
+        "bytes": 141944,
+        "triangles": 1781,
+        "parts": [
+          "этаж_1",
+          "этаж_2",
+          "крыша"
+        ],
+        "note": "3D-модель подключена в формате GLB; ориентация предварительно согласована с осью улицы в OpenStreetMap и подлежит проверке по фотографиям фасадов."
+      },
+      "availableFloors": [],
+      "interior": {
+        "status": "hypothetical_in_model",
+        "isHypothetical": true,
+        "note": "Планы этажей и фото интерьеров пока не добавлены; имеющиеся в 3D-модели перегородки носят предварительный характер (предположительно)."
+      },
+      "photos": [],
+      "documents": [],
+      "sources": [
+        "Государственный архив Костанайской области"
+      ]
+    },
+    {
+      "id": "3597",
+      "number": "3597",
+      "name": "Эвакогоспиталь № 3597",
+      "coordinates": [
+        63.6309126,
+        53.2224622
+      ],
+      "mapMarker": true,
+      "locationScope": "kostanay",
+      "multiBuildingCount": 3,
+      "multiBuildingConfirmed": false,
+      "multiBuildingNote": "Госпиталь развёрнут в трёх зданиях; приведено четыре адреса без объединения. По подтверждению заказчика (25.12.2026) 3D-модель относится к зданию по адресу ул. Амангельды, 134; исходная точка разметки KML на карте сохранена без изменений.",
+      "addresses": [
+        {
+          "id": "3597-amangeldy-134",
+          "buildingName": "Здание первой земской больницы",
+          "address": "ул. Амангельды, 134",
+          "oldAddress": null,
+          "modernAddress": null,
+          "note": "Указано в документе и подтверждено заказчиком (относится к № 3597)."
+        },
+        {
+          "id": "3597-1maya-111",
+          "buildingName": "Больница им. Ленина",
+          "address": "ул. 1 Мая, 111",
+          "oldAddress": "ул. 1 Мая, 151 «А»",
+          "modernAddress": null,
+          "note": "Старый адрес уточнён заказчиком: ул. 1 Мая, 151 «А»."
+        },
+        {
+          "id": "3597-lenina-100",
+          "buildingName": "Роддом",
+          "address": "ул. Ленина, 100",
+          "oldAddress": null,
+          "modernAddress": "ул. Аль-Фараби",
+          "note": "Ныне улица Аль-Фараби."
+        },
+        {
+          "id": "3597-lenina-100a",
+          "buildingName": "Пединститут",
+          "address": "ул. Ленина, 100а",
+          "oldAddress": null,
+          "modernAddress": "ул. Аль-Фараби",
+          "note": "Ныне улица Аль-Фараби."
+        }
+      ],
+      "historical": {
+        "title": "Эвакуационный госпиталь № 3597",
+        "beds": "600-720",
+        "dislocation": "Больница им. Ленина (ул. 1 Мая, 111), роддом (ул. Ленина, 100), пединститут (ул. Ленина, 100а). Здание первой земской больницы. Амангельды 134.",
+        "kmlDescription": "Ранее: Больница им. Ленина (ул. 1 Мая, 111), роддом (ул. Ленина, 100), пединститут (ул. Ленина, 100а).",
+        "operationPeriod": "28.07.1941–23.02.1942.",
+        "staff": "Начальник – хирург М. Ф. Мокроусов. Врачи Ландау и А. Е. Полуместная; фельдшер П. Я. Уколов; лейтенанты медслужбы З. И. Солодова и А. С. Садчикова (старшая медсестра); хирургическая сестра М. И. Репина; перевязочная сестра М. Феоктистова; медсёстры И. Гноева, М. Баишева, Г. Лебедева, О. Садчикова, М. Ефимова, М. Степанова, В. Задорожная, Р. Тимаева, З. Щебетун-Фоменкова, Т. Кондрашова, О. Колесниченко, Т. Форофонтова, Р. И. Половинкина, Ф. Х. Латыпова и др.",
+        "staffNote": null,
+        "buildingHistory": "",
+        "patientCount": "",
+        "activityFeatures": ""
+      },
+      "dimensions": {
+        "lengthM": 14.28,
+        "widthM": 14.01,
+        "heightM": 12.64,
+        "originalAsDrawnM": {
+          "length": 18.67,
+          "width": 18.32,
+          "height": 16.52
+        },
+        "tzReferenceM": {
+          "length": 20,
+          "width": 10
+        },
+        "provisionalScaleK": 0.765,
+        "isProvisional": true,
+        "note": "Равномерный коэффициент по площади ориентира для полной модели здания (k = 0,765 → 14,28 × 14,01 × 12,64 м). По уточнению заказчика (25.12.2026) модель относится к зданию на ул. Амангельды, 134."
+      },
+      "model": {
+        "path": "models/hospital-3597.glb",
+        "status": "ready",
+        "orientationStatus": "osm_preliminary",
+        "azimuthDeg": 221,
+        "azimuthSource": "По оси ул. Амангельды (ул. Амангельды, 134, Здание первой земской больницы) в OpenStreetMap (~221° ЮЗ); фото фасада ожидаются.",
+        "orientationConfirmedByPhoto": false,
+        "modelBuildingAddress": "ул. Амангельды, 134 (Здание первой земской больницы — подтверждено заказчиком 25.12.2026)",
+        "bytes": 376236,
+        "triangles": 5357,
+        "parts": [
+          "крыша",
+          "этаж_2",
+          "этаж_1"
+        ],
+        "note": "3D-модель подключена в формате GLB; ориентация предварительно согласована с осью улицы в OpenStreetMap и подлежит проверке по фотографиям фасадов."
+      },
+      "availableFloors": [],
+      "interior": {
+        "status": "hypothetical_in_model",
+        "isHypothetical": true,
+        "note": "Планы этажей и фото интерьеров пока не добавлены; имеющиеся в 3D-модели перегородки носят предварительный характер (предположительно)."
+      },
+      "photos": [],
+      "documents": [],
+      "sources": [
+        "Государственный архив Костанайской области"
+      ]
+    },
+    {
+      "id": "3598",
+      "number": "3598",
+      "name": "Эвакогоспиталь № 3598",
+      "coordinates": [
+        63.6489936,
+        53.2216711
+      ],
+      "mapMarker": true,
+      "locationScope": "kostanay",
+      "multiBuildingCount": 1,
+      "multiBuildingConfirmed": true,
+      "multiBuildingNote": null,
+      "addresses": [
+        {
+          "id": "3598-nazarbayeva-68",
+          "buildingName": "Здание государственной начальной школы (ныне КГКП Кустанайский колледж сферы обслуживания)",
+          "address": "пр. Нурсултана Назарбаева, 68",
+          "oldAddress": null,
+          "modernAddress": null,
+          "note": null
+        }
+      ],
+      "historical": {
+        "title": "Эвакуационный госпиталь № 3598",
+        "beds": "200–240",
+        "dislocation": "Здание государственной начальной школы. Ныне КГКП Кустанайский колледж сферы обслуживания. Проспект Нурсултана Назарбаева 68.",
+        "kmlDescription": "Ранее: Здание государственной начальной школы. Ныне КГКП Кустанайский колледж сферы обслуживания. Проспект Нурсултана Назарбаева 68.",
+        "operationPeriod": "13.09.1941–24.12.1942.",
+        "staff": "Начальник – военврач 3 ранга Е. И. Дальян.",
+        "staffNote": null,
+        "buildingHistory": "",
+        "patientCount": "",
+        "activityFeatures": ""
+      },
+      "dimensions": {
+        "lengthM": 40.77,
+        "widthM": 29.43,
+        "heightM": 11.78,
+        "originalAsDrawnM": {
+          "length": 97.08,
+          "width": 70.08,
+          "height": 28.05
+        },
+        "tzReferenceM": {
+          "length": 40,
+          "width": 30
+        },
+        "provisionalScaleK": 0.42,
+        "isProvisional": true,
+        "note": "Равномерный масштаб k = 0,42: габариты модели (40,8 × 29,4 × 11,8 м) совпадают с контуром OpenStreetMap (41,5 × 28,4 м) и ориентиром ТЗ (40 × 30 м) в пределах ±4 %."
+      },
+      "model": {
+        "path": "models/hospital-3598.glb",
+        "status": "ready",
+        "orientationStatus": "osm_preliminary",
+        "azimuthDeg": 218,
+        "azimuthSource": "Согласовано с формой контура и осью пр. Нурсултана Назарбаева в OpenStreetMap (~218° ЮЗ); подтвердить по фотографиям.",
+        "orientationConfirmedByPhoto": false,
+        "modelBuildingAddress": null,
+        "bytes": 900236,
+        "triangles": 12975,
+        "parts": [
+          "этаж_1",
+          "этаж_2",
+          "крыша"
+        ],
+        "note": "3D-модель подключена в формате GLB; ориентация предварительно согласована с осью улицы в OpenStreetMap и подлежит проверке по фотографиям фасадов."
+      },
+      "availableFloors": [],
+      "interior": {
+        "status": "none",
+        "isHypothetical": false,
+        "note": "В исходной 3D-модели представлена только наружная оболочка здания; планы этажей ожидаются от заказчика."
+      },
+      "photos": [],
+      "documents": [],
+      "sources": [
+        "Государственный архив Костанайской области"
+      ]
+    },
+    {
+      "id": "1864",
+      "number": "1864",
+      "name": "Эвакогоспиталь № 1864",
+      "coordinates": null,
+      "mapMarker": false,
+      "locationScope": "karabalyk_district",
+      "multiBuildingCount": 1,
+      "multiBuildingConfirmed": true,
+      "multiBuildingNote": null,
+      "addresses": [
+        {
+          "id": "1864-karabalyk",
+          "buildingName": "Посёлок Комсомолец (Карабалык)",
+          "address": "Поселок Комсомолец (Карабалык)",
+          "oldAddress": null,
+          "modernAddress": null,
+          "note": "Карабалыкский район (за пределами карты г. Костаная)."
+        }
+      ],
+      "historical": {
+        "title": "Эвакуационный госпиталь № 1864",
+        "beds": "600",
+        "dislocation": "Поселок Комсомолец (Карабалык).",
+        "kmlDescription": null,
+        "operationPeriod": "10.12.1941–12.06.1942",
+        "staff": "Начальник – военврач 1 ранга В. Р. Вуткевич; врачи М. Ф. Шашко, М. Н. Крюков, В. А. Королев, Н. И. Головинская",
+        "staffNote": null,
+        "buildingHistory": "",
+        "patientCount": "",
+        "activityFeatures": ""
+      },
+      "dimensions": {
+        "lengthM": null,
+        "widthM": null,
+        "heightM": null,
+        "originalAsDrawnM": null,
+        "tzReferenceM": null,
+        "provisionalScaleK": null,
+        "isProvisional": false,
+        "note": "Для госпиталя №1864 3D-модель не создаётся (решение заказчика от 17.12.2026)."
+      },
+      "model": {
+        "path": null,
+        "status": "none",
+        "orientationStatus": "not_applicable",
+        "azimuthDeg": null,
+        "azimuthSource": null,
+        "orientationConfirmedByPhoto": false,
+        "modelBuildingAddress": null,
+        "bytes": null,
+        "triangles": null,
+        "parts": [],
+        "note": "3D-модель не предусмотрена (Карабалыкский район)."
+      },
+      "availableFloors": [],
+      "interior": {
+        "status": "none",
+        "isHypothetical": false,
+        "note": "Госпиталь №1864 представлен исторической справкой вне карты и без 3D-модели."
+      },
+      "photos": [],
+      "documents": [],
+      "sources": [
+        "Государственный архив Костанайской области"
+      ]
+    }
+  ]
+}

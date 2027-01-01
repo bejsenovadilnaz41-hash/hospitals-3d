@@ -1,0 +1,204 @@
+{
+  "coordinateSystem": "glTF 2.0 (Y-up, 1 unit = 1 meter, front -Y_skp -> +Z_gltf, base Y=0)",
+  "originalsPreserved": true,
+  "models": {
+    "2445": {
+      "id": "2445",
+      "modelUrl": "models/hospital-2445.glb",
+      "bytes": 140480,
+      "scaleK": 0.526,
+      "scaleBasis": "Предварительный равномерный коэффициент этапа 1 (k = 0,526); на этапе 4 проверить высоту по фотографиям (контур в OSM: 62,6 × 21,1 м, 2 этажа).",
+      "originalAsDrawnM": {
+        "length": 70.17,
+        "width": 30.96,
+        "height": 33.55
+      },
+      "scaledM": {
+        "length": 36.91,
+        "width": 16.29,
+        "height": 17.65
+      },
+      "expectedScaledM": {
+        "length": 36.91,
+        "width": 16.29,
+        "height": 17.65
+      },
+      "azimuthDeg": 221,
+      "azimuthSource": "По оси ул. Тауелсиздик в OpenStreetMap (лицевой фасад к улице, ~221° ЮЗ); фото фасада ожидаются.",
+      "orientationConfirmedByPhoto": false,
+      "vertices": 2949,
+      "triangles": 1754,
+      "windowCount": 8,
+      "doorCount": 1,
+      "parts": [
+        "крыша",
+        "этаж_1",
+        "этаж_2"
+      ],
+      "materials": [
+        "[Brick Antique 01]",
+        "[Roofing Scalloped]",
+        "__default_horizontal",
+        "__window_frame",
+        "__window_glass",
+        "__door_frame",
+        "__door_wood",
+        "__door_metal"
+      ],
+      "tzTargetM": {
+        "length": 60,
+        "width": 10,
+        "ratio": 6
+      }
+    },
+    "2446": {
+      "id": "2446",
+      "modelUrl": "models/hospital-2446.glb",
+      "bytes": 141944,
+      "scaleK": 0.845,
+      "scaleBasis": "Равномерный масштаб по контуру здания в OpenStreetMap (ул. Пушкина, 33: 29,6 × 28,6 м; k ≈ 0,845). Высоту уточнить по фотографиям на этапе 4.",
+      "originalAsDrawnM": {
+        "length": 35.48,
+        "width": 33.43,
+        "height": 18.88
+      },
+      "scaledM": {
+        "length": 29.98,
+        "width": 28.25,
+        "height": 15.95
+      },
+      "expectedScaledM": {
+        "length": 29.98,
+        "width": 28.25,
+        "height": 15.95
+      },
+      "azimuthDeg": 42,
+      "azimuthSource": "По оси ул. Пушкина в OpenStreetMap (~42° СВ); расположение портика уточнить по фотографиям.",
+      "orientationConfirmedByPhoto": false,
+      "vertices": 3007,
+      "triangles": 1781,
+      "windowCount": 5,
+      "doorCount": 1,
+      "parts": [
+        "этаж_1",
+        "этаж_2",
+        "крыша"
+      ],
+      "materials": [
+        "[Brick Antique 01]",
+        "__default_horizontal",
+        "__window_frame",
+        "__window_glass",
+        "__door_frame",
+        "__door_wood",
+        "__door_metal",
+        "[Roofing Scalloped]",
+        "__default_sloped"
+      ],
+      "tzTargetM": {
+        "length": 30,
+        "width": 20,
+        "ratio": 1.5
+      }
+    },
+    "3597": {
+      "id": "3597",
+      "modelUrl": "models/hospital-3597.glb",
+      "bytes": 376236,
+      "scaleK": 0.765,
+      "scaleBasis": "Равномерный коэффициент по площади ориентира для полной модели здания (k = 0,765 → 14,28 × 14,01 × 12,64 м). По уточнению заказчика (25.12.2026) модель относится к зданию на ул. Амангельды, 134.",
+      "originalAsDrawnM": {
+        "length": 18.67,
+        "width": 18.32,
+        "height": 16.52
+      },
+      "scaledM": {
+        "length": 14.28,
+        "width": 14.01,
+        "height": 12.64
+      },
+      "expectedScaledM": {
+        "length": 14.28,
+        "width": 14.01,
+        "height": 12.64
+      },
+      "azimuthDeg": 221,
+      "azimuthSource": "По оси ул. Амангельды (ул. Амангельды, 134, Здание первой земской больницы) в OpenStreetMap (~221° ЮЗ); фото фасада ожидаются.",
+      "orientationConfirmedByPhoto": false,
+      "vertices": 9074,
+      "triangles": 5357,
+      "windowCount": 18,
+      "doorCount": 1,
+      "parts": [
+        "крыша",
+        "этаж_2",
+        "этаж_1"
+      ],
+      "materials": [
+        "__default_horizontal",
+        "[Roofing Shingles Wood]",
+        "[Brick Antique 01]",
+        "__default_sloped",
+        "__window_frame",
+        "__window_glass",
+        "[Polished Concrete New]",
+        "__door_frame",
+        "__door_wood",
+        "__door_metal"
+      ],
+      "tzTargetM": {
+        "length": 20,
+        "width": 10,
+        "ratio": 2
+      }
+    },
+    "3598": {
+      "id": "3598",
+      "modelUrl": "models/hospital-3598.glb",
+      "bytes": 900236,
+      "scaleK": 0.42,
+      "scaleBasis": "Равномерный масштаб k = 0,42: габариты модели (40,8 × 29,4 × 11,8 м) совпадают с контуром OpenStreetMap (41,5 × 28,4 м) и ориентиром ТЗ (40 × 30 м) в пределах ±4 %.",
+      "originalAsDrawnM": {
+        "length": 97.08,
+        "width": 70.08,
+        "height": 28.05
+      },
+      "scaledM": {
+        "length": 40.77,
+        "width": 29.43,
+        "height": 11.78
+      },
+      "expectedScaledM": {
+        "length": 40.77,
+        "width": 29.43,
+        "height": 11.78
+      },
+      "azimuthDeg": 218,
+      "azimuthSource": "Согласовано с формой контура и осью пр. Нурсултана Назарбаева в OpenStreetMap (~218° ЮЗ); подтвердить по фотографиям.",
+      "orientationConfirmedByPhoto": false,
+      "vertices": 24612,
+      "triangles": 12975,
+      "windowCount": 121,
+      "doorCount": 1,
+      "parts": [
+        "этаж_1",
+        "этаж_2",
+        "крыша"
+      ],
+      "materials": [
+        "[Brick Antique 01]",
+        "__window_frame",
+        "__window_glass",
+        "__door_frame",
+        "__door_wood",
+        "__door_metal",
+        "[Roofing Scalloped]"
+      ],
+      "tzTargetM": {
+        "length": 40,
+        "width": 30,
+        "ratio": 1.33
+      }
+    }
+  }
+}
